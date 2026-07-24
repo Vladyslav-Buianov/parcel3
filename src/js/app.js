@@ -1,5 +1,7 @@
 import {nanoid} from 'nanoid';
 import Chart from 'chart.js/auto';
+import * as basicLightbox from 'basiclightbox';
+import {alert, notice, info, success, error, defaultModules} from '@pnotify/core/dist/PNotify.js';
 // const products = [
 //   {
 //     name: "Ноутбук",
@@ -108,34 +110,48 @@ import Chart from 'chart.js/auto';
 //     listRef.insertAdjacentElement(item);
 // }
 
-(async function() {
-  const data = [
-    { year: 2010, count: 10 },
-    { year: 2011, count: 20 },
-    { year: 2012, count: 15 },
-    { year: 2013, count: 25 },
-    { year: 2014, count: 22 },
-    { year: 2015, count: 30 },
-    { year: 2016, count: 28 },
-  ];
+// (async function() {
+//   const data = [
+//     { year: 2010, count: 10 },
+//     { year: 2011, count: 20 },
+//     { year: 2012, count: 15 },
+//     { year: 2013, count: 25 },
+//     { year: 2014, count: 22 },
+//     { year: 2015, count: 30 },
+//     { year: 2016, count: 28 },
+//   ];
 
-  new Chart(
-    document.getElementById('acquisitions'),
-    {
-      type: 'bar',
-      data: {
-        labels: data.map(row => row.year),
-        datasets: [
-          {
-            label: 'Acquisitions by year',
-            data: data.map(row => row.count)
-          }
-        ]
-      }
-    }
-  );
-  const config = {
-  type: 'doughnut',
-  data: data,
-};
-})();
+//   new Chart(
+//     document.getElementById('acquisitions'),
+//     {
+//       type: 'bar',
+//       data: {
+//         labels: data.map(row => row.year),
+//         datasets: [
+//           {
+//             label: 'Acquisitions by year',
+//             data: data.map(row => row.count)
+//           }
+//         ]
+//       }
+//     }
+//   );
+//   const config = {
+//   type: 'doughnut',
+//   data: data,
+// };
+// })();
+
+// const btnRef = document.querySelector(".open_modal");
+
+// const instance = basicLightbox.create(`
+//     <div class="modal">
+//         <h1>This is a modal</h1>
+
+//     </div>
+// `)
+
+
+
+// instance.show()
+
